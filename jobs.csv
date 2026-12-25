@@ -28,3 +28,52 @@ Bring us into your stack and your standards, and our engineers extend your team.
 Bootstrapped since 2009, profitable since day one, and studied at Harvard Business School. Let's discuss what you're building →",https://si.linkedin.com/jobs/view/full-stack-engineer-react-python-remote-work-ref%23313927-at-bairesdev-4505490695,2027-03-25,"€51,000.00
  -
  €96,000.00"
+Senior Full-Stack Engineer,Full-time,Master's Degree,,Slovenia,Gambling Facilities and Casinos,2026-09-23,2027-03-25,"Hi there! We're hiring a Senior Full-Stack Engineer, strongest on the backend, to join our small, highleverage engineering team. The role is fully remote, and English is enough. At Gaming Systems we build Mind, an AI-first casino management platform: software that runs live casino floors around the clock, covering slot machines, gaming tables, cashiers, player wallets, loyalty, compliance and reporting. Our customer base is growing, and the product has to keep up. We're not looking for someone who takes a ticket, builds exactly what it says and moveson. We're looking for someone who genuinely cares: you own a domain, you understandwhy a feature exists, and you push back when something doesn't make sense, for thebusiness or for the code. What you'll do:
+• Own a domain end to end. Wallets, machines, tables, customers, reporting: youbecome the person who knows how a part of the system works, why it works that way, and where it needs to go next.
+• Build mostly backend: domain models, commands and queries, events, databaseschema and migrations, integrations, performance.
+• Work on the frontend when the feature needs it: our Angular web app and our Expo /React Native mobile apps.
+• Shape the product. Ask why, and spot edge cases and conflicts with existing rulesbefore code is written.
+• Take initiative. Notice what's slow, fragile or missing and fix it, or raise it, withoutwaiting to be asked.
+• Review your teammates' code, and keep the domain documentation up to date as thesystem changes. A small team, amplified by AIWe're a small team that ships like a much bigger one, because we work at the edge ofwhat AI coding agents can do. The agents don't replace engineering judgment; theymultiply it. Claude Code and Codex are part of everyone's day, for implementation, reviews, research and documentation.
+• You do the thinking, agents do more of the typing. You decide what to build, designthe domain model, break work into well-scoped tasks, steer the agents and own everyline that merges.
+• Judgment over autopilot. You know when to delegate, when to verify and when it'sfaster to write it yourself. AI output is reviewed and tested like any other code, andyou answer for it.
+• Make the codebase work for agents. Clear conventions, agent instructions(AGENTS. md), skills and docs let agents do good work. When an agent goes wrong, you fix the cause, not just the output.
+• Push the edge. Try new tools and workflows, measure whether they actually help, share what works with the team and drop what doesn't. How we work:
+• Readability and maintainability come first. Code is read far more often than it'swritten, by teammates and by agents. We write for the next person who has to changeit: clear names, small focused units, simple over clever.
+• Pragmatic, and we challenge requirements. A requirement is a starting point, not acontract. We question it, cut what doesn't earn its place and pick the simplestsolution that solves the real problem.
+• Domain-driven design. The codebase is organised by business domain, with CQRSand event-driven communication. Business rules live in domain models, not scatteredacross services.
+• Clarify before building. For anything unclear, we hold a structured clarificationsession (we call it a ""grill"") to agree requirements and edge cases before writing code.
+• Documentation as part of the work. Domain rules go into each feature's contextdocs, and technical decisions into ADRs, in the same PR as the code.
+• Reviews and tests. Every change is reviewed by AI reviewers, and critical changesalso by a teammate, and every use case is covered by integration tests. Who we're looking for:
+• Ownership and initiative, first. You care how the product works for the customer, notjust whether your PR merged.
+• You favour readable, maintainable code and the simplest solution that works.
+• Senior level: many years of professional software engineering, with a strong backendfocus.
+• Strong Type Script and Node. js.
+• Solid relational database skills (Postgre SQL or similar): schema design, migrations, query performance.
+• Experience designing domain models and backend architecture for complex businessrules.
+• Willingness to work on the frontend (Angular, React Native / Expo) when a featureneeds it.
+• Hands-on experience building with AI coding agents (Claude Code, Codex, Cursor orsimilar), and the judgment to know when to delegate, when to verify and when towrite it yourself.
+• Clear written English. You'll discuss requirements, write docs and review code in English.
+• Able to work remotely and independently, in a small team where you're trusted todecide. Bonus points: Our stack Every one of these is a plus, and none is required:
+• Technologies: Backend Nest JS, Type ORM, Postgre SQL, Rabbit MQ, Bull MQ, Redis
+• Architecture: Domain-driven design, CQRS, event-driven systems
+• Frontend: Angular (signals), Tailwind
+• Mobile: React Native / Expo
+• Tooling: Nx monorepo, Jest, Playwright, Git Hub Actions
+• AI engineering: Writing agent instructions and skills, building MCP tools, designing multi-agent workflows
+• Domain: Casino, gaming, payments, wallets or other regulated, money-handling systems What we offer:
+• Fully remote work, flexibility.
+• A small senior team where your opinion shapes the product, not just the code.
+• Real ownership of a business domain.
+• A team that keeps experimenting with new AI tools and workflows, with room for youto shape how we work.
+• Other benefits (equipment, learning budget, holidays).",hiring@gamingsystems.com,https://si.linkedin.com/company/gaming-systems,Gaming Systems,https://cdn.prod.website-files.com/6a7af1bfe3e75819c6f844f9/6abf679b77af2ac0cd60eb3c_Open%20Graph.png,Gambling Facilities and Casinos,2024,Privately Held,http://www.gamingsystems.com/,Various,"The Mind casino management suite provides all the specialist applications required to run an efficient, optimised brick-and-mortar casino. We will help you to deliver excellent customer service and profitable marketing and rewards, whilst meeting your compliance obligations.
+
+Mind captures more data at lower latency and using it to power a team of digital agents that will make your business more capable and efficient.
+
+Your player’s phone is the main point of interaction with the system. We will put your own branded app in the app stores to provide your players with the best experience, save you money and maintain a meaningful connection.
+
+Our marketing automation suite will drive revenue and help you build stronger relationships with your players. Meanwhile, our workflow engine and policy framework will enable you to control every task and reinforce your key processes.
+
+Alongside our innovative range of solutions, we offer top-quality customer service. Our consultants offer expert advice in fields such as marketing, compliance and AI adoption to help our partners excel.",https://si.linkedin.com/jobs/view/senior-full-stack-engineer-at-gaming-systems-4503183997,2027-03-25,"€51,000.00
+ -
+ €96,000.00"
